@@ -1,0 +1,3 @@
+rational constants checked
+ladder signs 128 pairs 15 max odds/conductance 0.9999902603
+blocks signs 128 pairs 4 max odds/conductance 0.0373162468
